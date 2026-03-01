@@ -2,9 +2,15 @@
 
 AgriAuction Hub is a full-stack MERN application for crop auctions, bidding, authentication, and profile management.
 
-## Screenshot
+## Screenshots
 
-![Login Page Screenshot](frontend/src/assets/login.webp)
+| Login                                                   | Register                                                   |
+| ------------------------------------------------------- | ---------------------------------------------------------- |
+| ![Login](screenshot/screenshot-2026-03-01-11-58-18.png) | ![Register](screenshot/screenshot-2026-03-01-11-58-29.png) |
+
+| Auctions                                                   | Dashboard                                                   |
+| ---------------------------------------------------------- | ----------------------------------------------------------- |
+| ![Auctions](screenshot/screenshot-2026-03-01-11-58-42.png) | ![Dashboard](screenshot/screenshot-2026-03-01-12-00-22.png) |
 
 ## Tech Stack
 
